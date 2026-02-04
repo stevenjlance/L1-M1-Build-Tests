@@ -1,0 +1,17 @@
+{
+  "name": "claude-code-starter",
+  "version": "1.0.0",
+  "description": "Starter repository for Claude Code Learning Path - Lesson 1",
+  "main": "src/cart.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"]
+  }
+}
